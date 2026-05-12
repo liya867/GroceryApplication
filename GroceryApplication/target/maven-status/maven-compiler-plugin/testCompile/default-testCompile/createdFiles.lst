@@ -1,0 +1,8 @@
+testscripts\AdminUsersTest.class
+testscripts\ManageNewsTest.class
+testscripts\LoginTest.class
+testscripts\HomeTest.class
+testscripts\ManageContactTest.class
+mainproject\BaseClass.class
+reportgeneration\Listerners.class
+retry\Retry.class
